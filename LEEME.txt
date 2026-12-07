@@ -1,0 +1,5 @@
+IGNIX CORE - Evidencia Frontend
+
+Para GitHub Pages, sube index.html y la carpeta modulos_gestion_de_caja_y_proveedores completa a la raíz del repositorio.
+La página de entrada es index.html.
+Los datos de demostración se guardan en localStorage del navegador; este prototipo no utiliza una base de datos ni un servidor backend.
